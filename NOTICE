@@ -1,0 +1,37 @@
+SkVP – školský vzdelávací program
+Copyright 2026 tarzanislav
+
+Tento program je licencovaný podľa licencie Apache, verzia 2.0 (súbor LICENSE).
+
+-------------------------------------------------------------------------------
+Súčasti tretích strán
+-------------------------------------------------------------------------------
+
+Program používa tieto knižnice s otvorenou licenciou. Každá zostáva pod svojou
+licenciou a s autorskými právami svojich autorov:
+
+  ClosedXML                   MIT        https://github.com/ClosedXML/ClosedXML
+  DocumentFormat.OpenXml      MIT        https://github.com/dotnet/Open-XML-SDK
+  PDFsharp a MigraDoc         MIT        https://github.com/empira/PDFsharp
+  CommunityToolkit.Mvvm       MIT        https://github.com/CommunityToolkit/dotnet
+  Microsoft.Data.Sqlite       MIT        https://github.com/dotnet/efcore
+  SQLitePCLRaw                Apache-2.0 https://github.com/ericsink/SQLitePCL.raw
+  SQLite                      voľné dielo (public domain)  https://sqlite.org
+  whisper.cpp (prepis hlasu)  MIT        https://github.com/ggml-org/whisper.cpp
+  modely Whisper              MIT        https://github.com/openai/whisper
+
+Kalendár menín (src/Kalendarium.Core/Data/meniny_sk.json):
+  Copyright (c) 2021 Peter Knezek, licencia MIT
+  (plné znenie v src/Kalendarium.Core/Data/meniny_sk_LICENSE.txt).
+
+-------------------------------------------------------------------------------
+Obsah, ktorý nie je súčasťou licencie programu
+-------------------------------------------------------------------------------
+
+  - Citáty (citaty.json) sú výroky známych osobností zo stránky
+    citaty-slavnych.sk; patria ich autorom.
+  - Texty Štátneho vzdelávacieho programu (svp_gymnazia.json) a učebný plán
+    vychádzajú z verejných dokumentov Ministerstva školstva SR a Štátneho
+    pedagogického ústavu.
+  - Novinky (novinky.json) sú krátke prehľady s odkazmi na oficiálne stránky,
+    ktorým obsah patrí.

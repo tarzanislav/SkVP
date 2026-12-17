@@ -43,6 +43,12 @@
     <EmbeddedResource Include="Zdroje\citaty.json" LogicalName="SkVP.Citaty.json" />
   </ItemGroup>
 
+  <!-- licencia programu a súčasti tretích strán – aj v nainštalovanom programe -->
+  <ItemGroup>
+    <None Include="..\..\LICENSE" Link="LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\NOTICE" Link="NOTICE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
   <ItemGroup Condition="Exists('Native\SkvpHlas.dll')">
     <!-- prepis diktovania bez internetu: whisper.cpp (MIT) – zostavuje ju GitHub Actions zo zdrojového kódu overenej verzie -->
     <None Include="Native\SkvpHlas.dll" Link="SkvpHlas.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />

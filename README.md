@@ -27,6 +27,14 @@ Prvý modul: **Učebné osnovy**.
 C# / .NET 10, WPF (vzhľad Fluent – Windows 11), SQLite. Knižnice s otvorenou licenciou bez poplatkov:
 ClosedXML, DocumentFormat.OpenXml, PDFsharp-MigraDoc, CommunityToolkit.Mvvm, Microsoft.Data.Sqlite (všetky MIT).
 
+## Licencia
+
+Program je licencovaný podľa **licencie Apache 2.0** – pozri [LICENSE](LICENSE). Môže ho ktokoľvek bezplatne používať,
+upravovať a šíriť (aj ako súčasť iného programu), ak zachová upozornenie o autorských právach a licencii a pri
+upravených súboroch uvedie, že boli zmenené. Licencia dáva aj patentové právo na použitie a vylučuje záruku.
+
+Knižnice tretích strán a obsah, ktorý nie je súčasťou licencie programu (citáty, texty ŠVP), sú uvedené v [NOTICE](NOTICE).
+
 ## Zostavenie
 
 Každý push zostaví program v GitHub Actions, spustí samotest (`SkVP.exe --samotest`) a vytvorí inštalátor.
