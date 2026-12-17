@@ -468,7 +468,7 @@ zmienka, kedy a v akom programe dokument vznikol.
   vynechá (vlastný text zostane).
 - Vlastnosti PDF: Creator = autor (škola), program sa nespomína.
 
-## Licencia Apache 2.0 (17. 12. 2026, na vetve vyvoj/etapa1)
+## Licencia Apache 2.0 (17. 12. 2026, vydané vo v0.1.153)
 Na žiadosť používateľa (odporúčanie z iného projektu): repozitár nemal licenciu.
 - `LICENSE` – úplné znenie Apache 2.0 (SHA-256 zhodné s oficiálnym textom), GitHub ju rozpoznáva ako Apache-2.0.
 - `NOTICE` – autor (Copyright 2026 tarzanislav), knižnice tretích strán (všetky MIT, SQLitePCLRaw Apache-2.0, SQLite
