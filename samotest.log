@@ -1,0 +1,1107 @@
+﻿11:21:27 priečinok: D:\a\_temp\skvp-samotest
+11:21:27 databáza vytvorená
+11:21:27 ok – vstavaný plán: 7 oblastí (je 7)
+11:21:27 ok – vstavaný plán: 43 predmetov (je 43)
+11:21:27 ok – vstavaný plán: typ školy bez označenia ISCED
+11:21:27 ok – označenie ISCED sa z textov odstráni
+11:21:30 ok – import z Excelu: 7 oblastí, 43 predmetov
+11:21:30 ok – import z Excelu: nadpisy tabuľky (bez ISCED)
+11:21:30 ok – oblasť s jedným predmetom rovnakého názvu
+11:21:31 ok – vytvorenie oblastí a predmetov
+11:21:31 ok – opakovaný import nič nezdvojí
+11:21:31 ok – typ školy uložený v nastaveniach
+11:21:31 ok – každá oblasť má vlastnú farbu
+11:21:31 ok – poradie oblastí podľa tabuľky
+11:21:31 ok – predmety prvej oblasti v poradí tabuľky
+11:21:31 ok – pridaný predmet je na konci oblasti
+11:21:31 ok – posun vyššie
+11:21:31 ok – predmet je o miesto vyššie
+11:21:31 ok – prvý predmet sa vyššie posunúť nedá
+11:21:31 ok – posun nižšie a koniec zoznamu
+11:21:31 ok – poradie je súvislé 0, 1, 2 …
+11:21:31 ok – presun predmetu do inej oblasti
+11:21:31 ok – premenovanie
+11:21:31 ok – prázdny názov sa nedá uložiť
+11:21:31 ok – odstránenie (kôš)
+11:21:31 ok – vrátenie odstráneného späť na pôvodné miesto
+11:21:31 ok – fyzika má 2 súvislosti
+11:21:31 ok – súvislosť vidno aj z druhej strany
+11:21:31 ok – názov väzby z oboch strán
+11:21:31 ok – zrušenie väzby
+11:21:31 ok – objekt sa nedá prepojiť sám so sebou
+11:21:31 ok – osnova uložená ako dokument Word (4380 B)
+11:21:31 ok – osnova predmetu: dokument Word je platný (kontrola OpenXML)
+11:21:31 ok – Word → program: počet blokov 8 = 8
+11:21:31 ok – Word → program: blok 0 je Nadpis (je Nadpis)
+11:21:31 ok – Word → program: nadpis „Charakteristika predmetu“
+11:21:31 ok – Word → program: blok 1 je Odsek (je Odsek)
+11:21:31 ok – Word → program: text odseku „Predmet rozvíja komunikačné a čitateľské kompetencie žiakov – ľščťžýáíéúäôň.⏎Druhý riadok odseku.“
+11:21:31 ok – Word → program: tučné písmo
+11:21:31 ok – Word → program: kurzíva
+11:21:31 ok – Word → program: podčiarknutie
+11:21:31 ok – Word → program: zarovnanie a odsadenie
+11:21:31 ok – Word → program: blok 2 je Nadpis (je Nadpis)
+11:21:31 ok – Word → program: nadpis „Ciele predmetu“
+11:21:31 ok – Word → program: blok 3 je Zoznam (je Zoznam)
+11:21:31 ok – Word → program: zoznam (3 položky)
+11:21:31 ok – Word → program / položka: počet blokov 1 = 1
+11:21:31 ok – Word → program / položka: blok 0 je Odsek (je Odsek)
+11:21:31 ok – Word → program / položka: text odseku „rozvíjať slovnú zásobu“
+11:21:31 ok – Word → program / položka: tučné písmo
+11:21:31 ok – Word → program / položka: kurzíva
+11:21:31 ok – Word → program / položka: podčiarknutie
+11:21:31 ok – Word → program / položka: zarovnanie a odsadenie
+11:21:31 ok – Word → program / položka: počet blokov 2 = 2
+11:21:31 ok – Word → program / položka: blok 0 je Odsek (je Odsek)
+11:21:31 ok – Word → program / položka: text odseku „čítať s porozumením“
+11:21:31 ok – Word → program / položka: tučné písmo
+11:21:31 ok – Word → program / položka: kurzíva
+11:21:31 ok – Word → program / položka: podčiarknutie
+11:21:31 ok – Word → program / položka: zarovnanie a odsadenie
+11:21:31 ok – Word → program / položka: blok 1 je Zoznam (je Zoznam)
+11:21:31 ok – Word → program / položka: zoznam (2 položky)
+11:21:31 ok – Word → program / položka / položka: počet blokov 1 = 1
+11:21:31 ok – Word → program / položka / položka: blok 0 je Odsek (je Odsek)
+11:21:31 ok – Word → program / položka / položka: text odseku „umelecké texty“
+11:21:31 ok – Word → program / položka / položka: tučné písmo
+11:21:31 ok – Word → program / položka / položka: kurzíva
+11:21:31 ok – Word → program / položka / položka: podčiarknutie
+11:21:31 ok – Word → program / položka / položka: zarovnanie a odsadenie
+11:21:31 ok – Word → program / položka / položka: počet blokov 1 = 1
+11:21:31 ok – Word → program / položka / položka: blok 0 je Odsek (je Odsek)
+11:21:31 ok – Word → program / položka / položka: text odseku „odborné texty“
+11:21:31 ok – Word → program / položka / položka: tučné písmo
+11:21:31 ok – Word → program / položka / položka: kurzíva
+11:21:31 ok – Word → program / položka / položka: podčiarknutie
+11:21:31 ok – Word → program / položka / položka: zarovnanie a odsadenie
+11:21:31 ok – Word → program / položka: počet blokov 1 = 1
+11:21:31 ok – Word → program / položka: blok 0 je Odsek (je Odsek)
+11:21:31 ok – Word → program / položka: text odseku „písať jasne a výstižne“
+11:21:31 ok – Word → program / položka: tučné písmo
+11:21:31 ok – Word → program / položka: kurzíva
+11:21:31 ok – Word → program / položka: podčiarknutie
+11:21:31 ok – Word → program / položka: zarovnanie a odsadenie
+11:21:31 ok – Word → program: blok 4 je Nadpis (je Nadpis)
+11:21:31 ok – Word → program: nadpis „Obsahový a výkonový štandard“
+11:21:31 ok – Word → program: blok 5 je Tabulka (je Tabulka)
+11:21:31 ok – Word → program: tabuľka 3×3
+11:21:31 ok – Word → program: tabuľka riadok 0 má 3 buniek (má 3)
+11:21:31 ok – Word → program: zlúčenie bunky [0,0] 1×1 (je 1×1)
+11:21:31 ok – Word → program: text bunky [0,0]
+11:21:31 ok – Word → program: zlúčenie bunky [0,1] 1×1 (je 1×1)
+11:21:31 ok – Word → program: text bunky [0,1]
+11:21:31 ok – Word → program: zlúčenie bunky [0,2] 1×1 (je 1×1)
+11:21:31 ok – Word → program: text bunky [0,2]
+11:21:31 ok – Word → program: tabuľka riadok 1 má 3 buniek (má 3)
+11:21:31 ok – Word → program: zlúčenie bunky [1,0] 1×2 (je 1×2)
+11:21:31 ok – Word → program: text bunky [1,0]
+11:21:31 ok – Word → program: zlúčenie bunky [1,1] 1×1 (je 1×1)
+11:21:31 ok – Word → program: text bunky [1,1]
+11:21:31 ok – Word → program: zlúčenie bunky [1,2] 1×1 (je 1×1)
+11:21:31 ok – Word → program: text bunky [1,2]
+11:21:31 ok – Word → program: tabuľka riadok 2 má 1 buniek (má 1)
+11:21:31 ok – Word → program: zlúčenie bunky [2,0] 2×1 (je 2×1)
+11:21:31 ok – Word → program: text bunky [2,0]
+11:21:31 ok – Word → program: šírky stĺpcov tabuľky
+11:21:31 ok – Word → program: blok 6 je Nadpis (je Nadpis)
+11:21:31 ok – Word → program: nadpis „Poznámka“
+11:21:31 ok – Word → program: blok 7 je Odsek (je Odsek)
+11:21:31 ok – Word → program: text odseku „Text zarovnaný do bloku.“
+11:21:31 ok – Word → program: tučné písmo
+11:21:31 ok – Word → program: kurzíva
+11:21:31 ok – Word → program: podčiarknutie
+11:21:31 ok – Word → program: zarovnanie a odsadenie
+11:21:31 ok – editor programu: počet blokov 8 = 8
+11:21:31 ok – editor programu: blok 0 je Nadpis (je Nadpis)
+11:21:31 ok – editor programu: nadpis „Charakteristika predmetu“
+11:21:31 ok – editor programu: blok 1 je Odsek (je Odsek)
+11:21:31 ok – editor programu: text odseku „Predmet rozvíja komunikačné a čitateľské kompetencie žiakov – ľščťžýáíéúäôň.⏎Druhý riadok odseku.“
+11:21:31 ok – editor programu: tučné písmo
+11:21:31 ok – editor programu: kurzíva
+11:21:31 ok – editor programu: podčiarknutie
+11:21:31 ok – editor programu: zarovnanie a odsadenie
+11:21:31 ok – editor programu: blok 2 je Nadpis (je Nadpis)
+11:21:31 ok – editor programu: nadpis „Ciele predmetu“
+11:21:31 ok – editor programu: blok 3 je Zoznam (je Zoznam)
+11:21:31 ok – editor programu: zoznam (3 položky)
+11:21:31 ok – editor programu / položka: počet blokov 1 = 1
+11:21:31 ok – editor programu / položka: blok 0 je Odsek (je Odsek)
+11:21:31 ok – editor programu / položka: text odseku „rozvíjať slovnú zásobu“
+11:21:31 ok – editor programu / položka: tučné písmo
+11:21:31 ok – editor programu / položka: kurzíva
+11:21:31 ok – editor programu / položka: podčiarknutie
+11:21:31 ok – editor programu / položka: zarovnanie a odsadenie
+11:21:31 ok – editor programu / položka: počet blokov 2 = 2
+11:21:31 ok – editor programu / položka: blok 0 je Odsek (je Odsek)
+11:21:31 ok – editor programu / položka: text odseku „čítať s porozumením“
+11:21:31 ok – editor programu / položka: tučné písmo
+11:21:31 ok – editor programu / položka: kurzíva
+11:21:31 ok – editor programu / položka: podčiarknutie
+11:21:31 ok – editor programu / položka: zarovnanie a odsadenie
+11:21:31 ok – editor programu / položka: blok 1 je Zoznam (je Zoznam)
+11:21:31 ok – editor programu / položka: zoznam (2 položky)
+11:21:31 ok – editor programu / položka / položka: počet blokov 1 = 1
+11:21:31 ok – editor programu / položka / položka: blok 0 je Odsek (je Odsek)
+11:21:31 ok – editor programu / položka / položka: text odseku „umelecké texty“
+11:21:31 ok – editor programu / položka / položka: tučné písmo
+11:21:31 ok – editor programu / položka / položka: kurzíva
+11:21:31 ok – editor programu / položka / položka: podčiarknutie
+11:21:31 ok – editor programu / položka / položka: zarovnanie a odsadenie
+11:21:31 ok – editor programu / položka / položka: počet blokov 1 = 1
+11:21:31 ok – editor programu / položka / položka: blok 0 je Odsek (je Odsek)
+11:21:31 ok – editor programu / položka / položka: text odseku „odborné texty“
+11:21:31 ok – editor programu / položka / položka: tučné písmo
+11:21:31 ok – editor programu / položka / položka: kurzíva
+11:21:31 ok – editor programu / položka / položka: podčiarknutie
+11:21:31 ok – editor programu / položka / položka: zarovnanie a odsadenie
+11:21:31 ok – editor programu / položka: počet blokov 1 = 1
+11:21:31 ok – editor programu / položka: blok 0 je Odsek (je Odsek)
+11:21:31 ok – editor programu / položka: text odseku „písať jasne a výstižne“
+11:21:31 ok – editor programu / položka: tučné písmo
+11:21:31 ok – editor programu / položka: kurzíva
+11:21:31 ok – editor programu / položka: podčiarknutie
+11:21:31 ok – editor programu / položka: zarovnanie a odsadenie
+11:21:31 ok – editor programu: blok 4 je Nadpis (je Nadpis)
+11:21:31 ok – editor programu: nadpis „Obsahový a výkonový štandard“
+11:21:31 ok – editor programu: blok 5 je Tabulka (je Tabulka)
+11:21:31 ok – editor programu: tabuľka 3×3
+11:21:31 ok – editor programu: tabuľka riadok 0 má 3 buniek (má 3)
+11:21:31 ok – editor programu: zlúčenie bunky [0,0] 1×1 (je 1×1)
+11:21:31 ok – editor programu: text bunky [0,0]
+11:21:31 ok – editor programu: zlúčenie bunky [0,1] 1×1 (je 1×1)
+11:21:31 ok – editor programu: text bunky [0,1]
+11:21:31 ok – editor programu: zlúčenie bunky [0,2] 1×1 (je 1×1)
+11:21:31 ok – editor programu: text bunky [0,2]
+11:21:31 ok – editor programu: tabuľka riadok 1 má 3 buniek (má 3)
+11:21:31 ok – editor programu: zlúčenie bunky [1,0] 1×2 (je 1×2)
+11:21:31 ok – editor programu: text bunky [1,0]
+11:21:31 ok – editor programu: zlúčenie bunky [1,1] 1×1 (je 1×1)
+11:21:31 ok – editor programu: text bunky [1,1]
+11:21:31 ok – editor programu: zlúčenie bunky [1,2] 1×1 (je 1×1)
+11:21:31 ok – editor programu: text bunky [1,2]
+11:21:31 ok – editor programu: tabuľka riadok 2 má 1 buniek (má 1)
+11:21:31 ok – editor programu: zlúčenie bunky [2,0] 2×1 (je 2×1)
+11:21:31 ok – editor programu: text bunky [2,0]
+11:21:31 ok – editor programu: šírky stĺpcov tabuľky
+11:21:31 ok – editor programu: blok 6 je Nadpis (je Nadpis)
+11:21:31 ok – editor programu: nadpis „Poznámka“
+11:21:31 ok – editor programu: blok 7 je Odsek (je Odsek)
+11:21:31 ok – editor programu: text odseku „Text zarovnaný do bloku.“
+11:21:31 ok – editor programu: tučné písmo
+11:21:31 ok – editor programu: kurzíva
+11:21:31 ok – editor programu: podčiarknutie
+11:21:31 ok – editor programu: zarovnanie a odsadenie
+11:21:31 ok – nadpisy so slovenskými štýlmi Wordu (Nadpis 1, Nadpis 2)
+11:21:31 ok – číslovaný zoznam zo slovenského Wordu
+11:21:31 ok – uloženie osnovy do databázy
+11:21:31 ok – rovnaký obsah sa druhý raz neuloží
+11:21:31 ok – prvá verzia nemá čo archivovať
+11:21:31 ok – dĺžka textu osnovy sa zapísala
+11:21:31 ok – uloženie upravenej osnovy
+11:21:31 ok – predchádzajúca verzia je v archíve
+11:21:31 ok – načítanie aktuálnej verzie
+11:21:31 ok – obnovenie staršej verzie (aktuálna sa zarchivovala)
+11:21:31 ok – poškodený súbor sa do databázy neuloží
+11:21:31 ok – vložený nadpis z Wordu sa rozpoznal
+11:21:31 ok – farba vloženého textu sa zrušila
+11:21:31 ok – cudzie písmo vloženého textu sa zrušilo (Segoe UI, Georgia)
+11:21:31 ok – celý dokument: 7 oblastí, 43 predmetov
+11:21:31 ok – celý dokument obsahuje osnovy a charakteristiku
+11:21:31 ok – číslo poradia predmetu 01, 02, 03 …
+11:21:32 ok – PDF celých osnov (97 strán)
+11:21:32 ok – tlač (tichý režim)
+11:21:32 ok – zostava jednej oblasti len so spracovanými osnovami
+11:21:32 ok – zostava vybraných oblastí
+11:21:32 ok – úvodná strana: predvolene bez textu dole (nie „Vytvorené … v programe SkVP“)
+11:21:32 ok – úvodná strana: text „v programe SkVP“ zo starších verzií sa vynechá, vlastný text zostane
+11:21:32 ok – uložené texty úvodnej strany
+11:21:32 ok – úvodná strana bez vypnutého riadku, bez ISCED a bez zmienky o programe
+11:21:33 ok – text dole na úvodnej strane môže obsahovať tabuľku
+11:21:33 ok – úvodná strana s tabuľkou: dokument Word je platný (kontrola OpenXML)
+11:21:33 ok – tabuľka a doplnený rok na úvodnej strane
+11:21:33 ok – predvolené texty úvodnej strany (text dole prázdny)
+11:21:33 ok – celé osnovy vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:33 ok – export do Wordu: predmety ako Nadpis 2
+11:21:33 zostavy v poriadku
+11:21:33 ok – osnova na šírku: dokument Word je platný (kontrola OpenXML)
+11:21:33 ok – osnova na šírku sa načíta so stranou na šírku
+11:21:33 ok – úzka tabuľka zostane úzka (0.55)
+11:21:33 ok – zlom strany z Wordu
+11:21:33 ok – osnova A4 na výšku nemá blok rozloženia
+11:21:33 ok – hluché miesta zlúčené (18 → 10 blokov)
+11:21:33 ok – zbytočné zlomy strán na začiatku a na konci sa vynechajú
+11:21:33 ok – editor zachová zlom strany a šírku tabuľky
+11:21:33 ok – jednotný vzhľad rozpozná nadpisy (1: Charakteristika predmetu, 2: 3. ročník)
+11:21:33 ok – jednotný vzhľad zachová stranu na šírku (8 hluchých miest)
+11:21:33 ok – hlavička tabuľky (nie pri tabuľke popis – hodnota)
+11:21:33 ok – jednotný vzhľad uložený do Wordu
+11:21:34 ok – zostava: osnova na šírku medzi stranami na výšku (VVSSVVVVVVVV)
+11:21:34 ok – zostava s osnovou na šírku: dokument Word je platný (kontrola OpenXML)
+11:21:34 ok – Word: časti na výšku a na šírku, každá s pätou (3 častí)
+11:21:34 ok – strana na šírku sa pri tlači na list na výšku otočí
+11:21:34 ok – tlač zmiešanej zostavy na listy na výšku
+11:21:34 rozloženie strán a jednotný vzhľad v poriadku
+11:21:34 ok – nepravidelná tabuľka: zlúčenia sa neprekrývajú, text sa nestratí
+11:21:34 ok – zostava s nepravidelnou tabuľkou: dokument Word je platný (kontrola OpenXML)
+11:21:34 ok – zostava s krížovými zlúčenými bunkami sa vysádza (bez chyby)
+11:21:34 ok – zvislé zlúčenia v celom riadku a 300 náhodných tabuliek sa vysádza (zlá mriežka 0, bez chyby)
+11:21:34 ok – tabuľka z Wordu: bunky zostanú vo svojich stĺpcoch
+11:21:34 ok – záznam činnosti s technickými podrobnosťami chyby a balík ZIP
+11:21:34 ok – vlastná šablóna: farba, písma, väčšie písmo aj nadpisy, uloženie ako JSON
+11:21:34 ok – šablóna Pastelový: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:34 ok – šablóna Pastelový: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:34 ok – šablóna Farebný: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:34 ok – šablóna Farebný: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:34 ok – šablóna Pestrý: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:34 ok – šablóna Pestrý: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:34 ok – šablóna Tyrkysový: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:34 ok – šablóna Tyrkysový: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Korálový: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Korálový: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Levanduľový: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Levanduľový: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Smaragdový: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Smaragdový: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Oceán: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Oceán: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Moderný: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Moderný: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Svieži: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Svieži: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Minimalistický: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Minimalistický: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Indigo: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Indigo: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Grafitový: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Grafitový: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Časopis: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Časopis: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Firemný: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:35 ok – šablóna Firemný: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Elegantný: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Elegantný: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Klasický: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Klasický: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Akademický: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Akademický: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Knižný: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Knižný: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Archívny: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Archívny: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Úradný: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Úradný: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Úsporný: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Úsporný: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Kompaktný: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Kompaktný: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Čitateľný: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Čitateľný: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Prezentačný: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:36 ok – šablóna Prezentačný: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:37 ok – šablóna Na tlač: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:37 ok – šablóna Na tlač: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:37 ok – šablóna Vlastná: zostava vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:37 ok – šablóna Vlastná: osnova vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:37 ok – šablóny vzhľadu: 26 šablón v 4 skupinách
+11:21:37 ok – šablóny vzhľadu (26 + vlastná): PDF, Word a editor bez zmeny textu
+11:21:37 ok – po ukážkach platí zvolená šablóna
+11:21:37 šablóny vzhľadu v poriadku
+11:21:37 ok – úvodná strana oblasti vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:37 ok – úvodná strana oblasti: zoznam 12, 16 aj 20 predmetov na jednej strane
+11:21:37 ok – úvodná strana oblasti: pri malom počte predmetov pôvodný vzhľad
+11:21:37 ok – logo školy je nastavené
+11:21:37 ok – logo na úvodnej strane aj všetky časti hlavičky sú predvolene zapnuté
+11:21:37 ok – predvolený text hlavičky (Školský vzdelávací program – Učebné osnovy)
+11:21:37 ok – logo na úvodnej strane (PDF a tlač)
+11:21:37 ok – logo v hlavičke ďalších strán (PDF a tlač)
+11:21:37 ok – úvodná strana nemá hlavičku
+11:21:38 ok – hlavička s logom: dokument Word je platný (kontrola OpenXML)
+11:21:38 ok – hlavička vo Worde: text, škola a logo (Školský vzdelávací program – Učebné osnovy | Gymnázium Ukážková 1, Vzorovo; obrázkov 1)
+11:21:38 ok – logo na úvodnej strane vo Worde
+11:21:38 ok – vlastný text hlavičky sa uložil
+11:21:38 ok – vypnuté logo na úvodnej strane
+11:21:38 ok – vypnuté logo v hlavičke
+11:21:38 ok – hlavička bez loga: dokument Word je platný (kontrola OpenXML)
+11:21:38 ok – Word: bez loga, s vlastným textom hlavičky
+11:21:38 ok – hlavička bez textu: dokument Word je platný (kontrola OpenXML)
+11:21:38 ok – vypnutý text hlavičky – zostane škola a logo
+11:21:38 ok – celá hlavička vypnutá naraz
+11:21:38 ok – dokument bez hlavičky: dokument Word je platný (kontrola OpenXML)
+11:21:38 ok – Word: dokument bez hlavičky
+11:21:38 ok – po vypnutí celej hlavičky sa jednotlivé časti pamätajú
+11:21:38 ok – predvolená hlavička (logo zostalo)
+11:21:38 ok – text hlavičky rovnaký ako nadpis sa neukladá zvlášť
+11:21:39 logo a hlavička v poriadku
+11:21:39 ok – nahradenie celého názvu v dokumente (2): Predmet Fyzika a astronómia nadväzuje na predmet Fyzika a astronómia z 1. ročníka.
+Fyzikálne pokusy, Fyzika2, Matematika a práca s informáciami, Matematika.
+
+11:21:39 ok – dokument po premenovaní: dokument Word je platný (kontrola OpenXML)
+11:21:39 ok – názov oblasti, ktorý obsahuje názov predmetu, sa nezmení
+11:21:39 ok – dokument bez názvu sa nemení
+11:21:39 ok – premenovanie predmetu Konverzácia v nemeckom jazyku
+11:21:39 ok – nový názov aj v osnove a charakteristike oblasti
+11:21:39 ok – pred premenovaním v texte sa zarchivovala verzia
+11:21:39 ok – opakované premenovanie nič nezmení
+11:21:39 premenovanie v dokumentoch v poriadku
+11:21:39 ok – brožúra 6 strán (-,1 | 2,- | 6,3 | 4,5)
+11:21:39 ok – 2 strany na list (1,2 | 3,4 | 5,-)
+11:21:39 ok – 8 strán na šírku na list na výšku
+11:21:39 ok – opakovanie strán
+11:21:39 ok – prázdna zostava bez listov
+11:21:39 ok – okraj na dierovanie vľavo, na zadnej strane vpravo
+11:21:39 ok – strana bez zväčšenia vyplní bunku
+11:21:39 ok – zväčšenie neoreže obsah strany
+11:21:39 ok – ručné otáčanie (0,2,0,2 ×1 | -o,1o,-o,1o ×1)
+11:21:39 ok – duplex (0,1o,2,-o D ×2)
+11:21:39 ok – jednostranná tlač
+11:21:39 ok – odpovede sprievodcu obojstrannej tlače
+11:21:39 ok – profil tlačiarne sa zapamätá
+11:21:39 ok – uložené voľby tlače
+11:21:39 rozmiestnenie strán a plán tlače v poriadku
+11:21:39 ok – PDF
+11:21:39 ok – PDF/A-2b
+11:21:39 ok – PDF/A-3b s dokumentom Word
+11:21:39 ok – PDF/X-4
+11:21:40 ok – obrázky PNG (5)
+11:21:40 ok – obrázky JPEG (5)
+11:21:41 ok – viacstranový TIFF
+11:21:42 ok – zašifrované PDF s heslom
+11:21:42 výstupy tlače v poriadku
+11:21:42 ok – čistý názov zo súboru
+11:21:42 ok – predmet podľa názvu súboru
+11:21:42 ok – predmet podľa textu dokumentu
+11:21:42 ok – neznámy predmet → nový
+11:21:42 ok – text PDF → nadpisy, odseky, zoznam a tabuľka (Nadpis, Odsek, Nadpis, Zoznam, Nadpis, Tabulka)
+11:21:42 ok – import: rozpoznaný predmet a rok zo súboru
+11:21:42 ok – stará osnova je zarchivovaná s rokom a záznamom
+11:21:42 ok – nová osnova je uložená
+11:21:42 ok – rok zmeny osnov a zdroj importu
+11:21:42 ok – kópia novej osnovy „číslo názov rok“
+11:21:42 ok – súbor archivovanej osnovy „… – archív rok“
+11:21:42 ok – zdrojový súbor zostal
+11:21:42 ok – sprievodca navrhne nový predmet
+11:21:42 ok – import do nového predmetu
+11:21:43 ok – PDF prevedené na Word bez Wordu (203 znakov)
+11:21:43 ok – osnova z PDF: dokument Word je platný (kontrola OpenXML)
+11:21:43 text z PDF: Skolsk)'/ vzdelåvaci program — I-Jéebné osnovy Clovek a priroda Vzdelåvacia oblast' • 1 predmet dovek a priroda • 01
+11:21:44 ok – oblasti a predmety: Excel tam a späť
+11:21:44 ok – oblasti a predmety vo Worde: dokument Word je platný (kontrola OpenXML)
+11:21:44 ok – oblasti a predmety: Word tam a späť (7/44)
+11:21:44 ok – oblasti a predmety z textu PDF (2/4)
+11:21:44 ok – oblasti a predmety z nadpisov a zoznamov Wordu
+11:21:44 ok – export: výber predmetov oblasti
+11:21:44 ok – export osnov do Wordu: dokument Word je platný (kontrola OpenXML)
+11:21:45 ok – export osnov do JPEG (13 strán)
+11:21:45 ok – každý predmet zvlášť s rokom v názve (11): 01 Fyzika 2025.pdf, 02 Chémia.pdf, 03 Biológia.pdf, 04 Experimentálna prírodoveda.pdf
+11:21:46 ok – súbor s jedným predmetom: bez nadpisu oblasti a bez otázky na aktualizáciu polí
+11:21:46 ok – súbor s osnovou na šírku začína hneď osnovou na šírku (PDF 2 strán)
+11:21:47 ok – export ako pri importe: priečinky, pôvodné názvy a formáty (11 z 11, podľa importu 3: Prírodné vedy\Fyzika gymnázium.pdf, Staré\Druhý predmet.docx, 03 Človek a príroda\03 Biológia.docx, 03 Človek a príroda\04 Experimentálna prírodoveda.docx)
+11:21:47 ok – export ako pri importe: Word: dokument Word je platný (kontrola OpenXML)
+11:21:47 ok – export ako pri importe: existujúce súbory sa neprepíšu
+11:21:48 ok – export ako pri importe: všetko PDF, nové názvy, bez pôvodného priečinka do priečinka oblasti
+11:21:48 ok – export ako pri importe: do pôvodného priečinka nie
+11:21:48 ok – okno exportu: ako pri importe (Priečinok aj názov súboru pozná 2 z 44 osnov. Pri 1 osnove importovanej v staršej verzii pozná len názov súboru – vyberte pôvodný priečinok importu a program podľa názvu nájde, v ktorom podpriečinku boli (inak pôjdu do priečinka oblasti). 41 osnov nebolo importovaných zo súboru – uložia sa do priečinka oblasti s novým názvom.)
+11:21:48 ok – okno exportu: všetko Word
+11:21:48 import a export v poriadku
+11:21:48 ok – záloha učebných osnov vo Worde (26 súborov)
+11:21:48 ok – pri každom dokumente Word je v zálohe aj PDF (13)
+11:21:48 ok – kontrola databázy
+11:21:48 ok – obnova všetkých dát zo zálohy
+11:21:48 ok – pred obnovou sa zálohoval súčasný stav
+11:21:48 ok – nastavenie pravidelnej zálohy
+11:21:49 ok – export a import nastavení (24)
+11:21:49 ok – import nastavení: prípona loga nemôže byť cesta
+11:21:49 servis v poriadku
+11:21:49 ok – rýchla a úplná kontrola integrity
+11:21:49 ok – kontrola väzieb
+11:21:49 ok – kontrola dát (Oblastí: 7, predmetov: 43. | Úvodné časti učebných osnov: bez úvodných častí (vypnuté). | Záverečné časti učebných osnov: bez záverečných častí (vypnuté).)
+11:21:49 ok – optimalizácia, indexy, kompaktovanie
+11:21:49 ok – prehľad databázy
+11:21:49 ok – kontrola väzieb nájde chybnú súvislosť
+11:21:49 ok – oprava väzieb
+11:21:49 ok – záchrana dát (Prenesených záznamov: 98, nečitateľných: 0.)
+11:21:49 správa databázy v poriadku
+11:21:49 ok – oblasti a predmety z HTML tabuľky (5)
+11:21:49 ok – oblasti a predmety z nadpisov a zoznamov HTML
+11:21:49 ok – oblasti a predmety z XML
+11:21:49 ok – oblasti a predmety z JSON
+11:21:49 ok – oblasti a predmety z diktovania (Človek a príroda: Fyzika, Chémia, Biológia | Matematika a práca s informáciami: Matematika, Informatika)
+11:21:49 ok – export a import oblastí a predmetov .json (7 oblastí, 43 predmetov)
+11:21:49 ok – export a import oblastí a predmetov .xml (7 oblastí, 43 predmetov)
+11:21:49 ok – export a import oblastí a predmetov .html (7 oblastí, 43 predmetov)
+11:21:49 ok – charakteristiky zo ŠVP: aktualizácia nahradí len ukážkové texty, prevzatie všetkých archivuje vlastné
+11:21:49 ok – webová stránka v kódovaní windows-1250
+11:21:49 import oblastí a predmetov v poriadku
+11:21:49 ok – adresa bez PSČ, kontrola PSČ a DIČ
+11:21:49 ok – rozdelenie adresy na časti
+11:21:49 ok – údaje o organizácii
+11:21:49 ok – údaje o škole na úvodnej strane, v hlavičke a päte
+11:21:49 ok – údaje o organizácii v dokumente Word (úvodná strana a päta)
+11:21:50 ok – okno úvodnej strany zachová údaje o škole v zostave a uloží adresu po častiach
+11:21:50 ok – údaje o škole aj v exporte oblastí a predmetov
+11:21:50 ok – export nastavení programu po skupinách (bez stavu tohto počítača)
+11:21:50 ok – import len vybraných skupín nastavení
+11:21:50 údaje o organizácii v poriadku
+11:21:50 ok – import z priečinka: 13 súborov
+11:21:50 ok – KAJ – profilácia anglický jazyk (Konverzácia v anglickom jazyku - profilácia anglický jazyk – úroveň B2)
+11:21:50 ok – KAJ – ostatné profilácie (Konverzácia v anglickom jazyku - profilácia šport, informatika, steam – úroveň B2)
+11:21:50 ok – úroveň B1: RUJ, NEJ, KRJ, KNJ
+11:21:50 ok – úroveň B2: Jazykom k maturite, ANJ, Reálie
+11:21:50 ok – SJL a SSJ bez úrovne
+11:21:50 ok – KAJ: jedna profilácia do existujúceho predmetu, druhá ako nový predmet
+11:21:50 ok – Jazykom k maturite: existujúci predmet sa použije raz
+11:21:51 ok – import všetkých jazykových osnov
+11:21:51 predmety oblasti Jazyk a komunikácia: Slovenský jazyk a literatúra | Anglický jazyk – úroveň B2 | Nemecký jazyk – úroveň B1 | Ruský jazyk – úroveň B1 | Seminár zo slovenského jazyka a literatúry | Konverzácia v anglickom jazyku - profilácia anglický jazyk – úroveň B2 | Konverzácia v anglickom jazyku - profilácia šport, informatika, steam – úroveň B2 | Konverzácia v nemeckom jazyku – úroveň B1 | Konverzácia v ruskom jazyku – úroveň B1 | Reálie anglicky hovoriacich krajín – úroveň B2 | Jazykom k maturite - anglický jazyk – úroveň B2 | Jazykom k maturite - ruský jazyk – úroveň B2 | Jazykom k maturite - nemecký jazyk – úroveň B2
+11:21:51 ok – názvy predmetov po importe
+11:21:51 ok – obe konverzácie v anglickom jazyku sú pod sebou
+11:21:51 ok – konverzácia v ruskom jazyku je pod ostatnými konverzáciami
+11:21:51 ok – Jazykom k maturite – všetky tri pod sebou
+11:21:51 ok – úroveň je zaznamenaná pri osnove
+11:21:51 ok – cesta importovaného súboru je zaznamenaná pri osnove
+11:21:51 ok – opakovaný import nájde predmet s úrovňou
+11:21:51 jazykové osnovy v poriadku
+11:21:51 ok – úvodná tabuľka: UdajeOsnovy { Profilacie = šport, informatika, anglický jazyk, STEAM, Platnost = od 1.9.2026, MaUdaje = True }
+11:21:51 ok – osnova po oprave úvodnej tabuľky: dokument Word je platný (kontrola OpenXML)
+11:21:51 ok – oprava sa zapísala do dokumentu
+11:21:51 ok – ostatné riadky tabuľky zostali
+11:21:51 ok – údaje v jednej bunke a platnosť bez popisu
+11:21:51 ok – oprava v jednej bunke
+11:21:51 ok – osnova bez úvodnej tabuľky
+11:21:51 úvodná tabuľka v poriadku
+11:21:51 ok – zálohy sú číslované za sebou
+11:21:51 ok – záloha obsahuje databázu
+11:21:51 ok – automatická záloha raz za deň
+11:21:51 ok – údaje Noviniek sú platné
+11:21:51 ok – Novinky: 65 overených informácií v 6 témach, 10 odporúčaných stránok
+11:21:51 ok – Novinky: téma osnovy má aspoň 3 informácie
+11:21:51 ok – Novinky: téma tematicke má aspoň 3 informácie
+11:21:51 ok – Novinky: téma ciele má aspoň 3 informácie
+11:21:51 ok – Novinky: téma maturita má aspoň 3 informácie
+11:21:51 ok – Novinky: téma prijimacky má aspoň 3 informácie
+11:21:51 ok – Novinky: téma skolskyrok má aspoň 3 informácie
+11:21:51 ok – všetky zdroje Noviniek sú oficiálne stránky (žiadne médiá)
+11:21:51 ok – zoznam oficiálnych domén odmieta médiá a podvrhnuté adresy
+11:21:51 Novinky: 30 z 65 informácií má aspoň dva oficiálne zdroje
+11:21:51 ok – texty termínov (rozsah, lehota, účinnosť)
+11:21:51 ok – odpočet termínov (o 6 dní, prebieha, ešte 21 dní, uplynulo)
+11:21:51 ok – najbližšie termíny sú nadchádzajúce a zoradené
+11:21:51 ok – RSS a Atom: správy iba s odkazom na oficiálnu stránku
+11:21:51 ok – správy sa zaradia do tém (nerelevantné bez témy), popis bez HTML, dátum
+11:21:51 ok – krížové potvrdenie: o téme píšu dva oficiálne zdroje
+11:21:51 ok – témy správ podľa kľúčových slov (súťaže a výstavba škôl nie sú vzdelávací obsah)
+11:21:51 ok – overenie údaja na stránke (potvrdené, zmenené, PDF, nedostupné)
+11:21:51 ok – novšie stiahnuté údaje Noviniek sa použijú
+11:21:51 ok – stiahnuté údaje s neoficiálnym zdrojom sa odmietnu
+11:21:51 ok – termíny do kalendára (.ics, celodenné udalosti)
+11:21:51 ok – obrazovka Novinky: 5 blokov (prázdniny sú na dashboarde), najbližšie termíny, termínovník po mesiacoch, filtre tém
+11:21:51 ok – filter témy
+11:21:51 ok – hľadanie v Novinkách (bez diakritiky)
+11:21:51 ok – Novinky: na každej strane bloku sú hore dôležité, potom odporúčané – najviac polovica strany; nič nechýba
+11:21:51 ok – Novinky: blok Maturita – dôležité hore, 6 informácií na strane, 3 strany
+11:21:51 ok – Novinky: ďalšia strana bloku (história) – staršie dôležité a odporúčané sú opäť hore
+11:21:51 ok – Novinky: dôležité sa držia hore, kým nepríde novšia – staršie (aj odporúčané) idú do histórie hore (d4,d3,d2,b7,b6,b5 | d1,o2,o1,b4,b3,b2 | b1)
+11:21:51 ok – Novinky: návrat na novšie informácie
+11:21:51 ok – Novinky: kopírovanie celej informácie
+11:21:51 ok – Novinky: informácia chýbajúca v nových údajoch zostáva v histórii bloku (nemaže sa)
+11:21:51 ok – Novinky: dátum pridania informácií
+11:21:58 overenie Noviniek na stránkach: 29 potvrdených, 67 dostupných, 0 nenájdených, 0 nedostupných
+11:21:58 RSS ministerstva a NIVaM: 4 správ k vzdelávaciemu obsahu, 56 iných, 0 krížovo potvrdených
+11:21:58   [maturita] 13.12.2026 Ministerstvo školstva, výskumu, vývoja a mládeže SR: Matematika pre život, nielen pre maturitu. Ministerstvo zverejnilo zoznam odborov
+11:21:58   [maturita] 30.11.2026 Ministerstvo školstva, výskumu, vývoja a mládeže SR: Počet slovenských vysokoškolákov v zahraničí zostáva stabilný, podiel maturantov rastie
+11:21:58   [prijimacky] 26.11.2026 Ministerstvo školstva, výskumu, vývoja a mládeže SR: ePrihlášky pomohli desaťtisícom detí dostať sa na preferovanú školu. Teraz získali aj ocenenie ITAPA
+11:21:58   [osnovy] 19.10.2026 Ministerstvo školstva, výskumu, vývoja a mládeže SR: Za tri roky na úroveň OECD. FinQ ukazuje výsledky zmien, na ktorých stojí aj kurikulárna reforma
+11:21:58 Novinky v poriadku
+11:21:58 ok – Kalendárium samotestu je v dočasnom priečinku
+11:21:58 ok – Kalendárium: meniny (23. 10. Alojzia) a sviatky (1. 1.)
+11:21:58 ok – pastelové farby: zjemnenie sýtych farieb, čitateľný text vo svetlom aj tmavom vzhľade, paleta oblastí
+11:21:58 ok – databáza výrokov: 1974 výrokov z citaty-slavnych.sk
+11:21:58 ok – v databáze nie sú výroky žijúcich politikov
+11:21:58 ok – výroky diktátorov sú predvolene skryté
+11:21:58 ok – výroky majú jedinečné čísla
+11:21:58 ok – výrok dňa: krátky, rovnaký celý deň, zajtra iný
+11:21:58 ok – skrytý výrok sa nezobrazí
+11:21:58 ok – skrytie výroku sa dá vrátiť
+11:21:58 ok – výrok s autorom v úvodzovkách
+11:21:59 ok – počasie: vyhľadanie miesta
+11:21:59 ok – počasie: aktuálny stav a predpoveď na 5 dní
+11:21:59 ok – počasie z vyrovnávacej pamäte (bez siete)
+11:21:59 počasie zo siete: Banská Bystrica 4 °C, Prevažne jasno
+11:21:59 ok – dashboard: meniny, prázdniny v školskom roku, najbližší termín z Noviniek
+11:21:59 ok – dashboard: sviatok 17. 11.
+11:21:59 ok – dashboard: počasie a výrok dňa
+11:21:59 ok – dashboard: tabuľka prázdnin 2026/2027 (posledný deň, termín, nástup, najbližšie prázdniny)
+11:21:59 ok – dashboard: jarné prázdniny podľa kraja
+11:21:59 ok – dashboard: prázdniny 2027/2028
+11:21:59 dashboard – dátum, meniny, sviatky, počasie a výroky v poriadku
+11:21:59 ok – úvodné a záverečné časti učebných osnov: skupiny existujú a sú predvolene vypnuté
+11:21:59 ok – vypnuté úvodné časti sa nedajú otvoriť
+11:21:59 ok – zapnutie skupín posuvníkom sa zapamätá
+11:21:59 ok – do zapnutých úvodných častí sa dá vojsť
+11:21:59 ok – pridanie úvodných a záverečných častí (dokumenty ako pri predmetoch)
+11:21:59 ok – časti sa nájdu ako predmety, do počtu predmetov sa nerátajú
+11:21:59 ok – predmety a časti sa medzi sebou nepresúvajú
+11:21:59 ok – zostava: úvodné časti pred oblasťami, záverečné za nimi, počet predmetov bez častí
+11:21:59 ok – zostava s časťami do PDF aj Wordu
+11:21:59 ok – Tlač a zostavy: voľba úvodných a záverečných častí
+11:22:00 ok – export: úvodné časti do „00 Úvodné časti…“, záverečné do „99 Záverečné časti…“
+11:22:00 ok – okno exportu ponúka úvodné časti
+11:22:00 ok – export oblastí a predmetov obsahuje úvodné a záverečné časti
+11:22:00 ok – import oblastí a predmetov: úvodné časti sa doplnia do svojej skupiny (nevznikne nová oblasť)
+11:22:00 ok – diktovanie rozpozná úvodné časti
+11:22:00 ok – import osnov pozná úvodné časti (zapnuté)
+11:22:00 ok – záloha učebných osnov obsahuje úvodné a záverečné časti
+11:22:00 ok – servis: kontrola dát uvádza úvodné časti
+11:22:00 ok – export nastavení programu: zapnutie častí
+11:22:00 ok – vypnuté úvodné a záverečné časti sa do tlače a importu nezaradia, ich dokumenty zostanú
+11:22:00 úvodné a záverečné časti učebných osnov v poriadku
+11:22:00 ok – databáza verzie 3: tabuľky kalendára, úloh a poznámok a predvolené typy udalostí
+11:22:00 ok – úloha bez textu sa neuloží
+11:22:00 ok – úlohy: viac predmetov naraz, zodpovedný, skupiny podľa termínu
+11:22:00 ok – úlohy sú zoradené podľa skupín (po termíne, dnes, bez termínu)
+11:22:00 ok – úlohy podľa predmetu (filter a odznaky)
+11:22:00 ok – hotová úloha je na konci, počty otvorených, po termíne a hotových
+11:22:00 ok – odstránenie hotových úloh
+11:22:00 ok – odstránenú úlohu sa dá vrátiť späť
+11:22:00 ok – úloha s termínom je v kalendári
+11:22:00 ok – poznámka: názov z prvého riadku, predvolená farba, naviazanie na predmet
+11:22:00 ok – poznámky: hľadanie bez diakritiky (aj podľa predmetu), deň, pripnuté
+11:22:00 ok – týždenné opakovanie do dátumu (4 výskyty)
+11:22:00 ok – mesačné opakovanie 31. dňa (február 28., marec 31., apríl 30.)
+11:22:00 ok – udalosť cez viac dní zasahuje aj do posledného dňa
+11:22:00 ok – koniec udalosti pred začiatkom sa neuloží
+11:22:00 ok – najbližšie termíny pri oblasti (panel Úlohy a poznámky)
+11:22:00 ok – prázdniny podľa kraja (jarné KE, PO; veľkonočné všade)
+11:22:00 ok – automatické termíny: maturita (Novinky, so zdrojom), polrok, pripomienka archivácie, prázdniny kraja
+11:22:00 ok – zdroje automatických termínov sa dajú vypnúť
+11:22:00 ok – platnosť osnovy a názov prázdnin
+11:22:00 ok – export .ics: opakovanie, pripomienka, úlohy, zalomenie riadkov podľa normy
+11:22:00 ok – úlohy a poznámky nie sú medzi odbornými súvislosťami predmetu
+11:22:00 ok – odstránený predmet zostane pri úlohe ako odstránený
+11:22:00 ok – pri stave „Na kontrolu“ program ponúkne úlohu
+11:22:01 ok – navrhované úlohy: kontrola osnovy, nezačaté osnovy (5 návrhov)
+11:22:01 ok – ponúknutá úloha sa vytvorila a návrh zmizol
+11:22:01 ok – skrytý návrh sa neukazuje
+11:22:01 ok – počty v menu a odznaky úloh pri predmete a oblasti
+11:22:01 ok – sekcia Úlohy otvorí vybranú úlohu
+11:22:01 ok – nová úloha sa naviaže na predmet z filtra
+11:22:01 ok – podrobnosti úlohy sa ukladajú priebežne
+11:22:01 ok – sekcia Poznámky otvorí vybranú poznámku
+11:22:01 ok – nová poznámka sa uloží a objaví na nástenke
+11:22:01 ok – kalendár: mesiac (6 týždňov), vybraný deň
+11:22:01 ok – kalendár: školský rok september – august
+11:22:01 ok – tlač do PDF: mesiac, školský rok, zoznam, úlohy, poznámky
+11:22:01 ok – panel Úlohy a poznámky pri oblasti (aj úlohy jej predmetov)
+11:22:01 ok – dashboard: úlohy a pripnuté poznámky
+11:22:01 ok – pripomienka udalosti deň vopred
+11:22:01 ok – prehľad dňa
+11:22:01 ok – export nastavení: kalendár a typy udalostí
+11:22:01 ok – servis: kontrola väzieb a dát s úlohami a poznámkami
+11:22:02 ok – archív školského roka obsahuje úlohy a poznámky k osnovám (aj PDF)
+11:22:02 kalendár, úlohy a poznámky v poriadku
+11:22:02 ok – hlavné okno: 7 oblastí, 43 predmetov
+11:22:03 ok – sekcia Novinky sa otvorí z menu
+11:22:03 ok – Novinky: 4 záložky (témy, termínovník, správy, odporúčané stránky)
+11:22:05 ok – pridanie predmetu v rozhraní (číslo 10)
+11:22:05 ok – posun predmetu vyššie v rozhraní
+11:22:05 ok – posun predmetu nižšie v rozhraní
+11:22:05 ok – presun predmetu ťahaním na začiatok
+11:22:05 ok – presun predmetu do inej oblasti
+11:22:05 ok – odstránenie s možnosťou vrátiť späť
+11:22:05 ok – vrátenie späť
+11:22:05 ok – osnova predmetu je rozpracovaná
+11:22:06 ok – zapnutie úprav
+11:22:06 ok – úprava v programe sa uložila do dokumentu Word
+11:22:06 ok – pred úpravou sa zarchivovala verzia
+11:22:06 ok – šablóna osnovy s nadpismi častí
+11:22:06 ok – nezmenená šablóna sa neuloží
+11:22:06 ok – úprava vo Worde sa začala
+11:22:06 ok – pracovná kópia má čitateľný názov
+11:22:07 ok – zmena uložená vo Worde sa prevzala do databázy
+11:22:07 ok – pred prevzatím z Wordu sa zarchivovala verzia
+11:22:08 ok – súvislosti predmetu v rozhraní
+11:22:08 ok – náhľad celých osnov (60 strán)
+11:22:09 ok – tlač jednej oblasti z jej stránky
+11:22:09 ok – náhľad v okne tlače ukazuje dokument (11 listov)
+11:22:09 ok – 2 strany na list
+11:22:09 ok – brožúra
+11:22:10 ok – archív osnovy s verziami
+11:22:10 ok – okno Vzhľad osnov: 26 šablón a náhľad dokumentu
+11:22:12 ok – okno Vzhľad osnov: skupina Klasické (6 šablón)
+11:22:13 ok – okno Vzhľad osnov: prispôsobená šablóna (Upravená šablóna Pestrý. 12.5 b)
+11:22:13 ok – vlastná šablóna sa uloží a je v galérii
+11:22:13 ok – okno Vzhľad osnov: upratanie tohto alebo všetkých dokumentov
+11:22:13 ok – sekcia Archív bez archivovaného roka
+11:22:14 ok – testovacia sada: 43 osnov a 7 charakteristík oblastí
+11:22:14 ok – testovacia osnova SJL: dokument Word je platný (kontrola OpenXML)
+11:22:14 ok – testovacia osnova Word → program: počet blokov 29 = 29
+11:22:14 ok – testovacia osnova Word → program: blok 0 je Tabulka (je Tabulka)
+11:22:14 ok – testovacia osnova Word → program: tabuľka 4×2
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 0 má 2 buniek (má 2)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [0,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [0,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [0,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [0,1]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 1 má 2 buniek (má 2)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [1,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [1,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [1,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [1,1]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 2 má 2 buniek (má 2)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [2,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [2,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [2,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [2,1]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 3 má 2 buniek (má 2)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [3,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [3,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [3,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [3,1]
+11:22:14 ok – testovacia osnova Word → program: šírky stĺpcov tabuľky
+11:22:14 ok – testovacia osnova Word → program: blok 1 je Nadpis (je Nadpis)
+11:22:14 ok – testovacia osnova Word → program: nadpis „Charakteristika predmetu“
+11:22:14 ok – testovacia osnova Word → program: blok 2 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program: text odseku „Predmet Slovenský jazyk a literatúra je kľúčovým predmetom gymnaziálneho vzdelávania. Spája jazykovú, slohovú a literárnu zložku do jedného celku, ktorý rozvíja čitateľskú gramotnosť, komunikačné zručnosti a estetické cítenie žiakov.“
+11:22:14 ok – testovacia osnova Word → program: tučné písmo
+11:22:14 ok – testovacia osnova Word → program: kurzíva
+11:22:14 ok – testovacia osnova Word → program: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program: blok 3 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program: text odseku „Jazyková zložka vedie žiakov k uvedomelému používaniu spisovného jazyka a k poznaniu jeho systému. Slohová zložka rozvíja schopnosť tvoriť ústne a písomné prejavy rôznych slohových postupov a žánrov. Literárna zložka sprostredkúva poznanie slovenskej a svetovej literatúry a rozvíja schopnosť interpretovať umelecký text.“
+11:22:14 ok – testovacia osnova Word → program: tučné písmo
+11:22:14 ok – testovacia osnova Word → program: kurzíva
+11:22:14 ok – testovacia osnova Word → program: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program: blok 4 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program: text odseku „Predmet pripravuje žiakov na maturitnú skúšku zo slovenského jazyka a literatúry (externá časť, písomná forma internej časti a ústna forma).“
+11:22:14 ok – testovacia osnova Word → program: tučné písmo
+11:22:14 ok – testovacia osnova Word → program: kurzíva
+11:22:14 ok – testovacia osnova Word → program: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program: blok 5 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program: text odseku „Učebná osnova vychádza zo vzdelávacieho štandardu štátneho vzdelávacieho programu pre gymnáziá so štvorročným vzdelávacím programom.“
+11:22:14 ok – testovacia osnova Word → program: tučné písmo
+11:22:14 ok – testovacia osnova Word → program: kurzíva
+11:22:14 ok – testovacia osnova Word → program: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program: blok 6 je Nadpis (je Nadpis)
+11:22:14 ok – testovacia osnova Word → program: nadpis „Ciele predmetu“
+11:22:14 ok – testovacia osnova Word → program: blok 7 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program: text odseku „Cieľom predmetu je viesť žiakov k tomu, aby vedeli:“
+11:22:14 ok – testovacia osnova Word → program: tučné písmo
+11:22:14 ok – testovacia osnova Word → program: kurzíva
+11:22:14 ok – testovacia osnova Word → program: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program: blok 8 je Zoznam (je Zoznam)
+11:22:14 ok – testovacia osnova Word → program: zoznam (6 položky)
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „používať spisovný jazyk v ústnej aj písomnej podobe v súlade s jazykovou normou“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „s porozumením čítať náučné, publicistické aj umelecké texty a kriticky hodnotiť informácie“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „tvoriť jazykovo správne a štylisticky vhodné texty rôznych slohových postupov a žánrov“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „poznať vývin slovenskej a svetovej literatúry v kontexte literárnych smerov a obdobia“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „interpretovať umelecký text a vyjadriť vlastný čitateľský zážitok a názor“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „rozvíjať vzťah k materinskému jazyku a k národnej kultúre“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program: blok 9 je Nadpis (je Nadpis)
+11:22:14 ok – testovacia osnova Word → program: nadpis „Obsahový a výkonový štandard“
+11:22:14 ok – testovacia osnova Word → program: blok 10 je Nadpis (je Nadpis)
+11:22:14 ok – testovacia osnova Word → program: nadpis „1. ročník“
+11:22:14 ok – testovacia osnova Word → program: blok 11 je Tabulka (je Tabulka)
+11:22:14 ok – testovacia osnova Word → program: tabuľka 5×3
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 0 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [0,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [0,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [0,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [0,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [0,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [0,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 1 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [1,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [1,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [1,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [1,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [1,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [1,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 2 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [2,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [2,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [2,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [2,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [2,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [2,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 3 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [3,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [3,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [3,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [3,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [3,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [3,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 4 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [4,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [4,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [4,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [4,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [4,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [4,2]
+11:22:14 ok – testovacia osnova Word → program: šírky stĺpcov tabuľky
+11:22:14 ok – testovacia osnova Word → program: blok 12 je Nadpis (je Nadpis)
+11:22:14 ok – testovacia osnova Word → program: nadpis „2. ročník“
+11:22:14 ok – testovacia osnova Word → program: blok 13 je Tabulka (je Tabulka)
+11:22:14 ok – testovacia osnova Word → program: tabuľka 5×3
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 0 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [0,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [0,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [0,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [0,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [0,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [0,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 1 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [1,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [1,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [1,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [1,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [1,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [1,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 2 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [2,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [2,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [2,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [2,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [2,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [2,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 3 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [3,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [3,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [3,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [3,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [3,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [3,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 4 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [4,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [4,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [4,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [4,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [4,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [4,2]
+11:22:14 ok – testovacia osnova Word → program: šírky stĺpcov tabuľky
+11:22:14 ok – testovacia osnova Word → program: blok 14 je Nadpis (je Nadpis)
+11:22:14 ok – testovacia osnova Word → program: nadpis „3. ročník“
+11:22:14 ok – testovacia osnova Word → program: blok 15 je Tabulka (je Tabulka)
+11:22:14 ok – testovacia osnova Word → program: tabuľka 5×3
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 0 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [0,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [0,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [0,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [0,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [0,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [0,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 1 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [1,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [1,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [1,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [1,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [1,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [1,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 2 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [2,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [2,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [2,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [2,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [2,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [2,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 3 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [3,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [3,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [3,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [3,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [3,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [3,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 4 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [4,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [4,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [4,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [4,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [4,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [4,2]
+11:22:14 ok – testovacia osnova Word → program: šírky stĺpcov tabuľky
+11:22:14 ok – testovacia osnova Word → program: blok 16 je Nadpis (je Nadpis)
+11:22:14 ok – testovacia osnova Word → program: nadpis „4. ročník“
+11:22:14 ok – testovacia osnova Word → program: blok 17 je Tabulka (je Tabulka)
+11:22:14 ok – testovacia osnova Word → program: tabuľka 5×3
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 0 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [0,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [0,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [0,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [0,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [0,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [0,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 1 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [1,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [1,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [1,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [1,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [1,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [1,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 2 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [2,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [2,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [2,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [2,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [2,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [2,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 3 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [3,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [3,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [3,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [3,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [3,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [3,2]
+11:22:14 ok – testovacia osnova Word → program: tabuľka riadok 4 má 3 buniek (má 3)
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [4,0] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [4,0]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [4,1] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [4,1]
+11:22:14 ok – testovacia osnova Word → program: zlúčenie bunky [4,2] 1×1 (je 1×1)
+11:22:14 ok – testovacia osnova Word → program: text bunky [4,2]
+11:22:14 ok – testovacia osnova Word → program: šírky stĺpcov tabuľky
+11:22:14 ok – testovacia osnova Word → program: blok 18 je Nadpis (je Nadpis)
+11:22:14 ok – testovacia osnova Word → program: nadpis „Metódy a formy práce“
+11:22:14 ok – testovacia osnova Word → program: blok 19 je Zoznam (je Zoznam)
+11:22:14 ok – testovacia osnova Word → program: zoznam (6 položky)
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „komunikatívny prístup – práca vo dvojiciach a skupinách, rolové hry, simulácie situácií“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „práca s autentickými textami (články, nahrávky, videá) a s textami rôznych slohových postupov“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „projektové vyučovanie a prezentácie, debaty a diskusie“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „samostatná práca so slovníkmi, gramatickými prehľadmi a digitálnymi nástrojmi“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „sebahodnotenie a vzájomné hodnotenie (portfólio, kontrolné zoznamy)“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „interpretácia umeleckého textu, literárne besedy a návštevy divadelných predstavení“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program: blok 20 je Nadpis (je Nadpis)
+11:22:14 ok – testovacia osnova Word → program: nadpis „Hodnotenie predmetu“
+11:22:14 ok – testovacia osnova Word → program: blok 21 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program: text odseku „Žiak je hodnotený v súlade s platnými predpismi o hodnotení a klasifikácii žiakov stredných škôl a so školským poriadkom.“
+11:22:14 ok – testovacia osnova Word → program: tučné písmo
+11:22:14 ok – testovacia osnova Word → program: kurzíva
+11:22:14 ok – testovacia osnova Word → program: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program: blok 22 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program: text odseku „Hodnotí sa priebežne počas celého školského roka a súhrnne na konci každého polroka; výsledné hodnotenie nie je aritmetickým priemerom známok, zohľadňuje aj aktivitu, prístup a pokrok žiaka.“
+11:22:14 ok – testovacia osnova Word → program: tučné písmo
+11:22:14 ok – testovacia osnova Word → program: kurzíva
+11:22:14 ok – testovacia osnova Word → program: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program: blok 23 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program: text odseku „Žiak pozná kritériá hodnotenia vopred; pri písomných prácach učiteľ oznámi rozsah učiva a spôsob bodovania.“
+11:22:14 ok – testovacia osnova Word → program: tučné písmo
+11:22:14 ok – testovacia osnova Word → program: kurzíva
+11:22:14 ok – testovacia osnova Word → program: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program: blok 24 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program: text odseku „Stupnica pre písomné práce a testy: 100 – 90 % výborný, 89 – 75 % chválitebný, 74 – 50 % dobrý, 49 – 30 % dostatočný, menej ako 30 % nedostatočný.“
+11:22:14 ok – testovacia osnova Word → program: tučné písmo
+11:22:14 ok – testovacia osnova Word → program: kurzíva
+11:22:14 ok – testovacia osnova Word → program: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program: blok 25 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program: text odseku „V každom polroku žiak píše jednu slohovú prácu; hodnotí sa obsah, kompozícia, jazyková správnosť a štylistika.“
+11:22:14 ok – testovacia osnova Word → program: tučné písmo
+11:22:14 ok – testovacia osnova Word → program: kurzíva
+11:22:14 ok – testovacia osnova Word → program: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program: blok 26 je Nadpis (je Nadpis)
+11:22:14 ok – testovacia osnova Word → program: nadpis „Učebné zdroje“
+11:22:14 ok – testovacia osnova Word → program: blok 27 je Zoznam (je Zoznam)
+11:22:14 ok – testovacia osnova Word → program: zoznam (5 položky)
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „schválené učebnice a pracovné zošity z edičného portfólia ministerstva školstva“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „učebné materiály a pracovné listy pripravené vyučujúcimi predmetovej komisie“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „digitálne vzdelávacie zdroje a školské e-learningové prostredie“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „Krátky slovník slovenského jazyka, Pravidlá slovenského pravopisu“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program / položka: počet blokov 1 = 1
+11:22:14 ok – testovacia osnova Word → program / položka: blok 0 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program / položka: text odseku „čítanky a výber umeleckých diel podľa odporúčaného zoznamu literatúry“
+11:22:14 ok – testovacia osnova Word → program / položka: tučné písmo
+11:22:14 ok – testovacia osnova Word → program / položka: kurzíva
+11:22:14 ok – testovacia osnova Word → program / položka: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program / položka: zarovnanie a odsadenie
+11:22:14 ok – testovacia osnova Word → program: blok 28 je Odsek (je Odsek)
+11:22:14 ok – testovacia osnova Word → program: text odseku „Testovacia sada – ukážkový text na vyskúšanie programu SkVP, nie oficiálny dokument školy.“
+11:22:14 ok – testovacia osnova Word → program: tučné písmo
+11:22:14 ok – testovacia osnova Word → program: kurzíva
+11:22:14 ok – testovacia osnova Word → program: podčiarknutie
+11:22:14 ok – testovacia osnova Word → program: zarovnanie a odsadenie
+11:22:15 ok – testovacia sada je nahratá (upozornenie v programe)
+11:22:15 ok – všetkých 43 predmetov má osnovu
+11:22:15 ok – testovacia sada obsahuje hotové osnovy
+11:22:15 ok – testovacia sada obsahuje súvislosti
+11:22:15 ok – testovacia sada: vymyslená škola, názov programu, texty úvodnej strany a hlavičky
+11:22:15 ok – testovacia sada: logo školy
+11:22:16 ok – testovacia sada: ukážkové úlohy, udalosti a poznámky
+11:22:18 ok – panel Úlohy a poznámky pri predmete (fyzika: udalosť a poznámka)
+11:22:20 ok – oprava názvu predmetu v riadku
+11:22:20 ok – nový názov sa prejavil aj v texte osnovy
+11:22:20 ok – vrátenie názvu späť aj v texte
+11:22:20 ok – údaje osnovy pod názvom predmetu (Profilácie: šport, informatika, anglický jazyk, STEAM | Platnosť: od 1.9.2026)
+11:22:20 ok – oprava údajov sa zapísala do osnovy
+11:22:20 ok – pred opravou údajov sa zarchivovala verzia
+11:22:20 ok – úprava osnovy sa premietne do údajov pod názvom
+11:22:23 ok – archív osnov za školský rok (50 dokumentov)
+11:22:23 ok – v priečinku archívu roka je pri každom dokumente Word aj PDF (50)
+11:22:23 ok – celé osnovy roka zostavené zo snímky v programe (náhľad, tlač, PDF, Word)
+11:22:24 ok – archív školského roka aj v archíve verzií
+11:22:24 ok – záznam o archíve školského roka
+11:22:24 ok – štatistiky archívu roka (43 predmetov, 14 hotových, 74.8 NS)
+11:22:24 ok – počet hotových osnov v archíve
+11:22:24 ok – archív roka si pamätá profilácie a platnosť osnovy
+11:22:24 ok – archív roka obsahuje charakteristiky oblastí
+11:22:24 ok – v minulom školskom roku sa osnovy testovacej sady nemenili
+11:22:26 ok – porovnanie s predchádzajúcim rokom (1 zmenených)
+11:22:26 ok – osnovy zmenené počas aktuálneho školského roka
+11:22:27 ok – sekcia Archív – vybraný rok so štatistikami
+11:22:27 ok – hľadanie v archíve a značka zmenenej osnovy (2 nájdených)
+11:22:27 ok – archivovaná osnova sa dá prečítať
+11:22:27 ok – najstarší archivovaný rok nemá s čím porovnať
+11:22:27 ok – štatistiky archívu v Exceli
+11:22:28 ok – prenos archívu bez verzií zo staršej verzie programu
+11:22:28 ok – archív zo staršej verzie programu prenesený so všetkými údajmi (43 predmetov, 50 dokumentov)
+11:22:28 ok – prenesený archív – údaje a stav osnovy
+11:22:28 ok – prenos starších archívov sa nezopakuje
+11:22:28 ok – prenesený archív v sekcii Archív
+11:22:28 ok – starší archív bez verzií – bez prehľadu predmetov
+11:22:28 ok – odstránenie archívu školského roka z programu
+11:22:28 ok – úvodná strana sady sa zhustením zmestí na jednu stranu (stupeň 2)
+11:22:29 ok – PDF testovacej sady (123 strán)
+11:22:29 ok – vymazanie sady odstráni jej ukážkové úlohy, udalosti a poznámky; vlastná úloha aj s naviazaním na predmet zostane
+11:22:29 ok – vymazanie osnov – oblasti a predmety zostali
+11:22:29 ok – osnovy aj archív sú vymazané
+11:22:29 ok – pred vymazaním sa vytvorila záloha
+11:22:29 ok – vymazanie osnov odstráni aj archív školských rokov v programe
+11:22:29 ok – vymazanie osnov: bez zvyškov vymyslenej školy ()
+11:22:30 ok – opätovné nahratie sady doplní školu aj logo
+11:22:30 ok – vymazanie všetkého
+11:22:30 ok – vymazanie všetkého: bez zvyškov vymyslenej školy ()
+11:22:32 ok – vymazanie sady ponechá vlastný názov školy, ostatné údaje sady zmaže
+11:22:33 ok – testovacia sada do prázdneho programu doplní aj oblasti a predmety
+11:22:33 ok – prepis hlasu bez internetu – knižnica whisper.cpp (v poriadku)
+11:22:33 ok – licencia whisper.cpp je priložená k programu
+11:22:33 ok – okno diktovania rozpozná oblasti a predmety
+11:22:33 ok – diktovanie: oblasť rozpoznaná aj bez dvojbodky (čiarka, pomlčka, malé písmená)
+11:22:33 ok – diktovanie: oblasť rozpoznaná aj pri chybe prepisu v jednom písmene („Človek a prírova“)
+11:22:33 ok – diktovanie: úprava prepisu (ozvena výzvy, ticho, prevzorkovanie na 16 kHz)
+11:22:33 ok – diktovanie: hlasové písanie Windows (Win+H)
+11:22:34 ok – diktovanie: model overený podľa SHA-256
+11:22:42 diktovanie bez internetu: model načítaný za 0.2 s, 7.1 s zvuku prepísaných za 8 s: „Človek a príroda, fyzika, chémia, biológia. Zdravié a pohyb, telesná a športová výchova.“
+11:22:42 ok – diktovanie bez internetu: slovenský text rozpoznaný (7 zo 7 výrazov)
+11:22:42 ok – diktovanie bez internetu: z prepisu sa rozpoznali oblasti a predmety (Človek a príroda: Fyzika, Chémia, Biológia | Zdravie a pohyb: Telesná a športová výchova)
+11:22:42 ok – prvé spustenie podľa ŠVP – 7 oblastí bez predmetov a údaje o škole
+11:22:42 ok – charakteristika oblasti podľa ŠVP
+11:22:42 ok – predmety z priečinka a podpriečinkov podľa úvodnej tabuľky a ich oblasti (Projektové vyučovanie → Človek a hodnoty | Fyzika → Človek a príroda | Seminár z dejepisu → Človek a spoločnosť | Anglický jazyk – úroveň B2 → Jazyk a komunikácia | Telesná a športová výchova → Zdravie a pohyb)
+11:22:43 ok – import osnov vytvorí predmety v oblastiach podľa ŠVP
+11:22:43 ok – predmety sú v správnych oblastiach
+11:22:43 ok – charakteristika oblasti je zhodná so ŠVP
+11:22:43 obrazovky v poriadku
+11:22:43 ok – väzby XAML na všetkých obrazovkách bez chýb (0)
+11:22:43 SAMOTEST OK
+  hlásenie: [Tlač] samotest (97 strán)
+  hlásenie: [Uložiť] Kalendar 2026-12.pdf
+  hlásenie: [Uložiť] Kalendar 2026-12-21.pdf
+  hlásenie: [Uložiť] Kalendar 2026-12-21.pdf
+  hlásenie: [Uložiť] Skolsky rok 2026-2027.pdf
+  hlásenie: [Uložiť] Ulohy.pdf
+  hlásenie: [Uložiť] Poznamky.pdf
+  hlásenie: [Word] D:\a\_temp\skvp-samotest\UpravyVoWorde\2\01 Slovenský jazyk a literatúra.docx
+  hlásenie: [Uložiť] Ucebne_osnovy_2026-12-17.pdf
+  hlásenie: [Otvoriť v systéme] D:\a\_temp\skvp-samotest\Export\Ucebne_osnovy_2026-12-17.pdf
+  hlásenie: [Uložiť] Ucebne_osnovy_2026-12-17.docx
+  hlásenie: [Otvoriť v systéme] D:\a\_temp\skvp-samotest\Export\Ucebne_osnovy_2026-12-17.docx
+  hlásenie: [Hlasové písanie] Win+H
